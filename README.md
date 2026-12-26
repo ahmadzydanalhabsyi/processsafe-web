@@ -1,8 +1,6 @@
 # ProcessSafe
 
-Demo edukasi keselamatan proses untuk latihan dan portofolio.
-
-Gunakan data fiktif. Mulai dari satu skenario HAZOP, tinjau risiko dan tindak lanjut, lalu cetak laporan. Unduh cadangan proyek untuk memindahkannya ke perangkat lain.
+Mulai dari satu skenario HAZOP, tinjau risiko dan tindak lanjut, lalu cetak laporan. Unduh cadangan proyek untuk memindahkannya ke perangkat lain.
 
 ## Batas penggunaan
 
