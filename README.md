@@ -16,7 +16,7 @@ ProcessSafe is a browser-based toolkit for learning process safety. Explore fict
 
 ## Try an example
 
-Select **Coba contoh HAZOP** to open a sample transfer line. Follow the deviation from its cause to its consequences, then review the safeguards. Select **Lanjut** to move through the steps and **Simpan & lihat hasil** to see the results. Open **Panduan** for help.
+Select **Try a HAZOP example** to open a sample transfer line. Use **Next** to trace how a closed valve can stop flow and disrupt operations. Review the safeguards, then select **Save & view results** to open the worksheet. Select **User guide** for help.
 
 *For education only. Technical evidence gaps remain after self-review. Engineering calculations are disabled. Do not use the results for design, operations, SIL determination, or startup approval.*
 
